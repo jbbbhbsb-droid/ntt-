@@ -1,0 +1,117 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "Thành Nguyễn",
+         Animation = "NTT Roblox"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=122196050552367825",
+       Size = {50, 50},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "Script Farm"})
+     local Tab2o = MakeTab({Name = "Script Hop sever"})
+     local Tab3o = MakeTab({Name = "Script lụm rương sever"})
+     local Tab4o = MakeTab({Name = "Script fruit sever"})
+     
+------- BUTTON
+        
+    
+  AddButton(Tab1o, {
+     Name = "Astral",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Overgustx2/Main/refs/heads/main/BloxFruits_25.html"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "W-arure Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/85e904ae1ff30824c1aa007fc7324f8f.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "gravity Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "hiru Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://pastefy.app/cbtro9Hc/raw"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "quantum Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "Zinner Hub",
+    Callback = function()
+	 getgenv().Team = "Pirates"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/HoangNguyenk8/Roblox/refs/heads/main/BF-Main.luau"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "visionx Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xSync-gg/VisionX/refs/heads/main/Server_Finder.lua"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "Teddy Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://pastefy.app/pc3uWAhW/raw"))()
+  end
+  })
+  
+  AddButton(Tab3o, {
+     Name = "rương Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hnc-roblox/HNC_Hub.Super.Chest/refs/heads/main/ChestBypass.lua"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "fruit HNC Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hnc-roblox/HNC_Roblox/refs/heads/main/AutoCollectFruit.lua"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "kaimm2 Hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kaimm2/BloxFruits/refs/heads/main/Find%20Fruit%20Script.txt"))()
+  end
+  })
